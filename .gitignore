@@ -1,0 +1,38 @@
+# Environment variables — NEVER commit your API keys
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ChromaDB persistent storage — this is generated data, not source code
+# The database lives at ~/.rag-agent/chroma_db (outside the project)
+# If you add a local chroma_db/ directory, ignore it here:
+chroma_db/
+
+# uv / pip artifacts
+.uv/
+dist/
+build/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
